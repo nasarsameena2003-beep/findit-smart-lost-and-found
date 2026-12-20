@@ -1,0 +1,6 @@
+{
+  "name": "FindIt — Smart University Lost and Found",
+  "description": "University of Vavuniya campus lost and found platform featuring perceptual image matching (pHash), metadata ranking, secure ownership verification, and Precision@K evaluation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
